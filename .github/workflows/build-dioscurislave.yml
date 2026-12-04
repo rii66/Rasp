@@ -7,6 +7,11 @@ on:
     paths:
       - "DioscuriSlave/**"
       - ".github/workflows/build-dioscurislave.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "DioscuriSlave/**"
+      - ".github/workflows/build-dioscurislave.yml"
 
 permissions:
   contents: read
